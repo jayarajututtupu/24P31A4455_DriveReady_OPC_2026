@@ -18,4 +18,4 @@ Each day folder includes its available README and source files. Day 1 also inclu
 
 ## Source attribution
 
-This repository is a personal copy/adaptation of the public workshop project originally shared in [the source repository](https://github.com/MaheshReddy2007/24P31A4438_DriveReady_OPC_2026). Original workshop content is retained, with student details updated for this copy.
+This repository is a personal copy/adaptation of the public workshop project originally shared in [the original author's GitHub profile](https://github.com/MaheshReddy2007). Original workshop content is retained, with student details updated for this copy.
