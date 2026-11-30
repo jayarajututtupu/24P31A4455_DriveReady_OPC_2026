@@ -3,19 +3,19 @@
 **Name:** Tuttupu Jaya Raju  
 **Roll Number:** 24P31A4455
 
-This repository contains the six-day DriveReady OPC / One Person Company AI Agents workshop project.
+## About
 
-## Project structure
+A six-day DriveReady OPC workshop project focused on AI agents, Python programming, agent workflows, and LangGraph.
 
-- `Day-1/` — Sweet Crumbs AI assistant workshop
-- `Day-2/` — Prompts, memory and Python agents
-- `Day-3/` — Day 3 workshop tasks
-- `Day-4/` — Day 4 workshop tasks
-- `Day-5/` — Day 5 workshop tasks
-- `Day-6/` — Workflows, planning and LangGraph
+## Project Structure
 
-Each day folder includes its available README and source files. Day 1 also includes a Jupyter notebook.
+- `Day-1/` — Sweet Crumbs AI Assistant
+- `Day-2/` — Prompts, Memory and Python Agents
+- `Day-3/` — AI Agent Development
+- `Day-4/` — AI Agent Tasks
+- `Day-5/` — Advanced Agent Tasks
+- `Day-6/` — Workflows and LangGraph
 
-## Source attribution
+## Credits
 
-This repository is a personal copy/adaptation of the original public DriveReady OPC 2026 workshop materials. Original workshop content is retained, with student details updated for this copy.
+Workshop materials and starter content: DriveReady OPC 2026.
