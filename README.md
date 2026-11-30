@@ -15,7 +15,3 @@ A six-day DriveReady OPC workshop project focused on AI agents, Python programmi
 - `Day-4/` — AI Agent Tasks
 - `Day-5/` — Advanced Agent Tasks
 - `Day-6/` — Workflows and LangGraph
-
-## Credits
-
-Workshop materials and starter content: DriveReady OPC 2026.
